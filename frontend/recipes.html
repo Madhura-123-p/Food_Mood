@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food_Mood | Recipes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand">Food<span>_Mood</span></a>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="recipes.html" class="active">Recipes</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main class="section container">
+
+    <p class="eyebrow">RECIPE COLLECTION</p>
+    <h1>Find your favourite dish.</h1>
+
+    <div class="recipe-controls">
+        <input type="text" id="recipeSearch"
+               placeholder="Search recipes...">
+
+        <select id="moodFilter">
+            <option value="All">All Moods</option>
+            <option value="Comfort">Comfort</option>
+            <option value="Happy">Happy</option>
+            <option value="Energetic">Energetic</option>
+            <option value="Relaxed">Relaxed</option>
+        </select>
+    </div>
+
+    <p id="resultCount"></p>
+
+    <div class="card-grid three" id="recipeList">
+
+        <article class="recipe-card"
+                 data-name="Garden Pasta"
+                 data-mood="Comfort">
+
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Garden pasta">
+
+            <div class="recipe-info">
+                <span class="tag">Comfort</span>
+                <h2>Garden Pasta</h2>
+                <p>25 minutes | Easy</p>
+
+                <details>
+                    <summary>View Recipe</summary>
+                    <p><b>Ingredients:</b> Pasta, tomato, garlic,
+                    olive oil and herbs.</p>
+                    <p><b>Method:</b> Boil pasta. Cook garlic
+                    and tomatoes in a pan. Mix with pasta
+                    and add herbs.</p>
+                </details>
+            </div>
+        </article>
+
+        <article class="recipe-card"
+                 data-name="Rainbow Salad"
+                 data-mood="Energetic">
+
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Rainbow salad">
+
+            <div class="recipe-info">
+                <span class="tag">Energetic</span>
+                <h2>Rainbow Salad</h2>
+                <p>15 minutes | Easy</p>
+
+                <details>
+                    <summary>View Recipe</summary>
+                    <p><b>Ingredients:</b> Lettuce, cucumber,
+                    tomato, carrot and lemon.</p>
+                    <p><b>Method:</b> Chop all vegetables.
+                    Mix them in a bowl and add lemon dressing.</p>
+                </details>
+            </div>
+        </article>
+
+        <article class="recipe-card"
+                 data-name="Classic Pizza"
+                 data-mood="Happy">
+
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Pizza">
+
+            <div class="recipe-info">
+                <span class="tag">Happy</span>
+                <h2>Classic Pizza</h2>
+                <p>35 minutes | Medium</p>
+
+                <details>
+                    <summary>View Recipe</summary>
+                    <p><b>Ingredients:</b> Pizza base, cheese,
+                    tomato sauce, capsicum and onion.</p>
+                    <p><b>Method:</b> Add sauce and toppings
+                    to the base. Bake until cheese melts.</p>
+                </details>
+            </div>
+        </article>
+
+        <article class="recipe-card"
+                 data-name="Berry Pancakes"
+                 data-mood="Relaxed">
+
+            <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=700&q=80" alt="Berry pancakes">
+
+            <div class="recipe-info">
+                <span class="tag">Relaxed</span>
+                <h2>Berry Pancakes</h2>
+                <p>20 minutes | Easy</p>
+
+                <details>
+                    <summary>View Recipe</summary>
+                    <p><b>Ingredients:</b> Flour, milk,
+                    baking powder, berries and honey.</p>
+                    <p><b>Method:</b> Prepare the batter.
+                    Cook pancakes on a pan and serve with berries.</p>
+                </details>
+            </div>
+        </article>
+
+    </div>
+
+    <p id="noResults" hidden>No recipes found!</p>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>© <span id="year"></span> Food_Mood</p>
+        <p>Made for food lovers ♥</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

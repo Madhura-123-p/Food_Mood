@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food_Mood | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand">Food<span>_Mood</span></a>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main class="section container contact-grid">
+
+    <div>
+        <p class="eyebrow">CONTACT US</p>
+        <h1>Have a recipe idea?</h1>
+
+        <p>
+            We would love to hear your feedback,
+            suggestions and favourite recipes.
+        </p>
+
+        <h3>🍴 Let's talk food!</h3>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+        <label for="name">Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email"
+               placeholder="Enter your email">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"
+                  placeholder="Write your message"></textarea>
+
+        <button type="submit" class="btn primary">
+            Send Message
+        </button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>© <span id="year"></span> Food_Mood</p>
+        <p>Made for food lovers ♥</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

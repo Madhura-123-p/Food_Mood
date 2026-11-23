@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food_Mood | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand">Food<span>_Mood</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero container">
+        <div>
+            <p class="eyebrow">GOOD FOOD, GOOD MOOD</p>
+
+            <h1>What are you in the mood to eat today?</h1>
+
+            <p>
+                Discover delicious recipes that match your cravings.
+                Find something tasty for every mood!
+            </p>
+
+            <div class="hero-actions">
+                <a href="recipes.html" class="btn primary">
+                    Explore Recipes
+                </a>
+
+                <a href="about.html" class="btn secondary">
+                    About Us
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+                 alt="Healthy food bowl">
+        </div>
+    </section>
+
+    <section class="section container">
+        <div class="section-heading">
+            <p class="eyebrow">CHOOSE YOUR VIBE</p>
+            <h2>Find food for your mood</h2>
+        </div>
+
+        <div class="mood-grid">
+
+            <a href="recipes.html?mood=Comfort" class="mood-card">
+                <span>🍲</span>
+                <h3>Comfort</h3>
+                <p>Warm and cosy food</p>
+            </a>
+
+            <a href="recipes.html?mood=Happy" class="mood-card">
+                <span>🍓</span>
+                <h3>Happy</h3>
+                <p>Bright and cheerful food</p>
+            </a>
+
+            <a href="recipes.html?mood=Energetic" class="mood-card">
+                <span>🥗</span>
+                <h3>Energetic</h3>
+                <p>Fresh and healthy food</p>
+            </a>
+
+            <a href="recipes.html?mood=Relaxed" class="mood-card">
+                <span>🥞</span>
+                <h3>Relaxed</h3>
+                <p>Easy-going treats</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="section soft-section">
+        <div class="container">
+            <h2>Popular Recipes</h2>
+
+            <div class="card-grid three">
+
+                <article class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Pasta">
+                    <div class="recipe-info">
+                        <h3>Garden Pasta</h3>
+                        <p>25 minutes | Easy</p>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Salad">
+                    <div class="recipe-info">
+                        <h3>Rainbow Salad</h3>
+                        <p>15 minutes | Easy</p>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Pizza">
+                    <div class="recipe-info">
+                        <h3>Classic Pizza</h3>
+                        <p>35 minutes | Medium</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <a href="recipes.html" class="btn primary">View All Recipes</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>© <span id="year"></span> Food_Mood</p>
+        <p>Made for food lovers ♥</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
