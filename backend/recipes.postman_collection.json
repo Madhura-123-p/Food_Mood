@@ -1,0 +1,108 @@
+{
+  "info": {
+    "name": "Food_Mood Recipe Management API",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "Health check",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/"
+      }
+    },
+    {
+      "name": "View all recipes",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/recipes"
+      }
+    },
+    {
+      "name": "View recipe 1",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/recipes/1"
+      }
+    },
+    {
+      "name": "Add recipe",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Chocolate Cake\",\n  \"description\": \"A delicious homemade chocolate cake\",\n  \"mood\": \"Happy\",\n  \"prepTime\": 35\n}"
+        },
+        "url": "http://localhost:3000/api/recipes"
+      }
+    },
+    {
+      "name": "Update recipe 1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Creamy Garden Pasta\",\n  \"description\": \"Creamy pasta with fresh vegetables\",\n  \"mood\": \"Comfort\",\n  \"prepTime\": 30\n}"
+        },
+        "url": "http://localhost:3000/api/recipes/1"
+      }
+    },
+    {
+      "name": "Delete recipe 2",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/recipes/2"
+      }
+    },
+    {
+      "name": "Filter by mood",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/recipes?mood=Comfort"
+      }
+    },
+    {
+      "name": "Search recipe",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/recipes?search=pasta"
+      }
+    },
+    {
+      "name": "Test invalid recipe",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"AI\",\n  \"description\": \"\",\n  \"mood\": \"Unknown\",\n  \"prepTime\": 0\n}"
+        },
+        "url": "http://localhost:3000/api/recipes"
+      }
+    },
+    {
+      "name": "Test missing recipe",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/recipes/9999"
+      }
+    }
+  ]
+}
