@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useAuth } from "../AuthContext";
 
 function Navbar() {
-  const { isAuthenticated, user, logout } = useAuth();
+  const { isAuthenticated, user, isAdmin, logout } = useAuth();
   const navigate = useNavigate();
 
   function handleLogout() {
@@ -23,6 +23,9 @@ function Navbar() {
           <NavLink to="/about">About</NavLink>
           <NavLink to="/recipes">Recipes</NavLink>
           <NavLink to="/contact">Contact</NavLink>
+          {isAdmin && (
+            <NavLink to="/admin/messages">Messages</NavLink>
+          )}
         </div>
 
         <div className="nav-account">

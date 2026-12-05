@@ -1,23 +1,49 @@
 
 import { useState } from "react";
+import api from "../services/api";
 
 function Contact() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [submitted, setSubmitted] = useState(false);
 
-  function handleSubmit(event) {
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+
+  async function handleSubmit(event) {
     event.preventDefault();
 
+    setSubmitted(false);
+    setError("");
+
     if (!name.trim() || !email.trim() || !message.trim()) {
+      setError("Please complete all fields.");
       return;
     }
 
-    setSubmitted(true);
-    setName("");
-    setEmail("");
-    setMessage("");
+    try {
+      setLoading(true);
+
+      await api.post("/contact", {
+        name: name.trim(),
+        email: email.trim(),
+        message: message.trim()
+      });
+
+      setSubmitted(true);
+      setName("");
+      setEmail("");
+      setMessage("");
+
+    } catch (err) {
+      setError(
+        err.response?.data?.message ||
+        "Unable to send your message. Please try again."
+      );
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -53,7 +79,13 @@ function Contact() {
 
           {submitted && (
             <p className="message success">
-              Thank you! Your message has been received in this form.
+              Thank you! Your message has been sent successfully.
+            </p>
+          )}
+
+          {error && (
+            <p className="message error">
+              {error}
             </p>
           )}
 
@@ -88,8 +120,12 @@ function Contact() {
               required
             />
 
-            <button type="submit" className="btn primary full-button">
-              Send Message
+            <button
+              type="submit"
+              className="btn primary full-button"
+              disabled={loading}
+            >
+              {loading ? "Sending..." : "Send Message"}
             </button>
           </form>
         </div>

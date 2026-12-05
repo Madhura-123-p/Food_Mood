@@ -7,6 +7,7 @@ const cors = require("cors");
 const pool = require("./db");
 
 const authRoutes = require("./routes/authRoutes");
+const contactRoutes = require("./routes/contactRoutes");
 const initializeAuthDatabase = require("./database/initAuth");
 
 const authenticateToken = require("./middleware/authMiddleware");
@@ -27,6 +28,7 @@ app.use(express.json());
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
+app.use("/api/contact", contactRoutes);
 
 // Test route
 app.get("/", (req, res) => {
